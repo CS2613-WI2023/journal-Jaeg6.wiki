@@ -1,1 +1,1 @@
-Welcome to the journal-Jaeg6 wiki!
+## Welcome to the journal-Jaeg6 wiki!
