@@ -1,0 +1,1 @@
+# Journal entry week 1
