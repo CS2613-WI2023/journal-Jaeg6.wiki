@@ -42,6 +42,8 @@ console.log(typeof bar); //this will return "string"
 ```
 
 ### Classes
+[Source used](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#classes-1)
+
 A Class serves as a definition for a custom object
 
 Example creating a class in javascript:
