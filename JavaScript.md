@@ -88,8 +88,6 @@ class Human {
 \
 \
 \
-\
-
 ### Sources:
 
 #### Variable definition:
