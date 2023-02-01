@@ -1,8 +1,11 @@
 # Javascript Journal entries
+
+This journal page details various concepts (and relative syntax) I have learned throughout the Javascript coding block.
 ## Contents
 - [Classes](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#classes)
 
 ### Classes
+A Class serves as a definition for a custom object
 
 Example creating a class in javascript:
 
