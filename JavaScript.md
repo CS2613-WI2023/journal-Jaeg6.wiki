@@ -4,8 +4,11 @@ This journal page details various concepts (and relative syntax) I have learned 
 ## Contents
 - [Variable Definition](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#variable-definition)
 - [Classes](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#classes)
+- [Sources](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#sources)
 
 ### Variable definition
+[Source used](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#variable-definition-1)
+
 Like Python, javascript variables are dynamically typed. This meaning, initial definition of a variable does not define its type. Instead its type is defined when the variable points to data. The type of data determines the variable's type. 
 
 I have learned of two ways to define variables:
