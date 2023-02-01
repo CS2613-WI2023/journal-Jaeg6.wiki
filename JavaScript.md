@@ -2,10 +2,11 @@
 
 This journal page details various concepts (and relative syntax) I have learned throughout the Javascript coding block.
 ## Contents
+- [Variable Definition](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#variable-definition)
 - [Classes](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#classes)
 
 ### Variable definition
-In javascript variables are dynamically typed. This meaning, initial definition of a variable does not define its type. Instead its type is defined when the variable points to data. The type of data determines the variable's type. 
+Like Python, javascript variables are dynamically typed. This meaning, initial definition of a variable does not define its type. Instead its type is defined when the variable points to data. The type of data determines the variable's type. 
 
 I have learned of two ways to define variables:
 
@@ -18,9 +19,10 @@ A regular variable is defined as follows:
 ```js
 var bar;
 ```
-
-Note that a type is not defined.
-
+Note that a data type is not defined.
+\
+\
+\
 Let's give the variable `bar` some data:
 ```js
 bar = 12;
@@ -30,18 +32,11 @@ Using the `typeof` operator will now show the variable's type
 ```js
 console.log(typeof bar) //this will return "number"
 ```
-
-
-
-
-
-
-A constant is defined as follows:
+Changing the data to a different type will result in the variable's type changing:
 ```js
-const foo;
+bar = "hello"
+console.log(typeof bar); //this will return "string"
 ```
-
-
 
 ### Classes
 A Class serves as a definition for a custom object
