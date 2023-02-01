@@ -1,6 +1,6 @@
 # Javascript Journal entries
 ## Contents
-- [Classes](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#contents)
+- [Classes](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#classes)
 
 ### Classes
 
