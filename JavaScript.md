@@ -1,5 +1,3 @@
-# Javascript Journal entries
-
 # Syntax & Semantics
 
 This journal page details various concepts (and relative syntax) I have learned throughout the Javascript coding block.
