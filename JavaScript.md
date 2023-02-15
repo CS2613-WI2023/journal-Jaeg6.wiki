@@ -92,3 +92,9 @@ https://www.javatpoint.com/javascript-variable#:~:text=A%20JavaScript%20variable
 
 #### Classes:
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes
+
+
+# Data Structures and Libraries
+### Sources:
+#### Basic data structures:
+https://www.simplilearn.com/common-data-structures-in-javascript-article
