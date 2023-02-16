@@ -95,6 +95,41 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes
 
 
 # Data Structures and Libraries
+Javascipt has a couple of data structures that I have discovered or used throughout the assignments. Below are a few I found and some short excerpts about each
+### Arrays - Stacks - Queues
+Like in many other programming languages, arrays are simple solutions to organizing and storing data. 
+```js
+const colours = []; //initialization
+colours = ["red", "green", "blue"];
+```
+Arrays also have built in functions to simulate stacks and queues:
+```js
+//stacks
+const colours = []; //initialization
+colours.push("red", "green"); //pushing red and green to the front of the array
+colours.pop(); //will pop "green" off the back of the array. Will return the popped item
+
+//queues
+colours.push("blue"); //current queue: ["blue", "red"]
+colours.shift(); //queue: ["red"], "blue" is returned
+```
+### Linked lists
+Linked lists involve a bit more setup but are able to store a much more detailed set of values, all of which do not need to share the same type. The implementation is very similar to Java's implementation.
+In a linked list implementation, a new class is created to serve as a node in the list which will contain the appropriate values to be stored as well as a 'link' to the next item in the list:
+```js
+class linkedList
+{
+   constructor(head = null)
+   {
+       this.data = data; //desired data to store in the list
+       this.head = head; //initialize the linked list's link 
+   }
+}
+```
+further functions will have to be written in order to manipulate or retrieve the data within a specific node in a list.
+
+There are many more data structures that I have not had the opportunity to work with. You can find more information about additional data structures in the [Sources](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#sources-1) section
+
 ### Sources:
 #### Basic data structures:
 https://www.simplilearn.com/common-data-structures-in-javascript-article
