@@ -1,10 +1,9 @@
+#### This journal page details various concepts (and relative syntax) I have learned throughout the Javascript coding block.
 # Syntax & Semantics
-
-This journal page details various concepts (and relative syntax) I have learned throughout the Javascript coding block.
 ## Contents
-- [Variable Definition](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#variable-definition)
-- [Classes](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#classes)
-- [Sources](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#sources)
+* [Variable Definition](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#variable-definition)
+* [Classes](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#classes)
+* [Sources](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#sources)
 
 ### Variable definition
 [Source used](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#variable-definition-1)
@@ -128,8 +127,37 @@ class linkedList
 ```
 further functions will have to be written in order to manipulate or retrieve the data within a specific node in a list.
 
-There are many more data structures that I have not had the opportunity to work with. You can find more information about additional data structures in the [Sources](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#sources-1) section
+There are many more data structures that I have not had the opportunity to work with. You can find more information about additional data structures in the [Sources](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#basic-data-structures) section
 
 ### Sources:
 #### Basic data structures:
 https://www.simplilearn.com/common-data-structures-in-javascript-article
+
+# Supported Paradigms
+Javascript supports multiple paradigms. This section will go over the various existing paradigms.
+
+### Object-Oriented
+Javascript has many functions for creating, manipulating, and accessing `objects`. Classes are used to define a new, custom, `object` which can be filled with ways to manipulate that object's stored data.
+Example class creation:
+```js
+class newObject()
+{
+  //class specific variables for storing class specific data
+  #name;
+  #age;
+
+  //when a newObject() is created, initialized required data with the constructor
+  constructor(name, age)
+  {
+    this.#name = name;
+    this.#age = age;
+  }
+
+  //further functions can be created to get or set object data or even apply this object's data in a different way
+}
+```
+# Under the Hood
+This section will cover details about how javascript is functioning in the backgroud, as well as where it is most applicable.
+
+### Interpretation
+Javascript is a programming language primarily used by web browsers. Much of its functionality is built under the pretense that it will be interpreted by a browser. Javascript's role in a browser, as opposed to HTML, is to provide a more interactive and dynamic experience to the user. One that HTML simply can not due to lack of features.
