@@ -158,7 +158,7 @@ class newObject()
 This section will cover details about how javascript is functioning in the backgroud, as well as where it is most applicable.
 
 ### Interpretation
-Javascript is a programming language primarily used by web browsers. Much of its functionality is built under the pretense that it will be interpreted by a browser. Javascript's role in a browser, as opposed to HTML, is to provide a more interactive and dynamic experience to the user. One that HTML simply can not due to lack of features.
+Javascript is a programming language primarily used by web browsers. Much of its functionality is built under the pretense that it will be interpreted by a browser. Javascript's role in a browser, as opposed to HTML, is to provide a more interactive and dynamic experience to the user. An experience HTML can not provide due to a lack of features.
 
 ### Sources:
 #### Basic data structures:
