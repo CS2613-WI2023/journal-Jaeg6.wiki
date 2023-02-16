@@ -160,6 +160,23 @@ This section will cover details about how javascript is functioning in the backg
 ### Interpretation
 Javascript is a programming language primarily used by web browsers. Much of its functionality is built under the pretense that it will be interpreted by a browser. Javascript's role in a browser, as opposed to HTML, is to provide a more interactive and dynamic experience to the user. An experience HTML can not provide due to a lack of features.
 
+### Memory management
+Javascripts approach to memory management is an automated system. When new data is created, memory will automatically be allocated to that data and similarly, if said data is removed, that memory will automatically be freed up for additional use. The term `garbage collection` is often used to describe the process of freeing unused memory.
+
+The limitations of an automated system is often that the user lacks any sort of control of how memory is allocated and freed.
+There are a few flags a user can define when running their javascript file:
+
+the `max-old-space-size` flag allows the user to adjust the available heap memory to the program
+```
+node --max-old-space-size=2000 main.js
+```
+
+the `expose-gc` and `inspect` flags will print out additional information to `stdin` about the garabage collection process, helping users to debug memory issues within their progam:
+```
+node --expose-gc --inspect main.js
+```
+
+
 ### Sources:
 #### Basic data structures:
 https://en.wikipedia.org/wiki/JavaScript
