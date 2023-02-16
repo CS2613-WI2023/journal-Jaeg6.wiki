@@ -1,4 +1,4 @@
-#### This journal page details various concepts (and relative syntax) I have learned throughout the Javascript coding block.
+This journal page details various concepts (and relative syntax) I have learned throughout the Javascript coding block.
 # Syntax & Semantics
 ## Contents
 * [Variable Definition](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#variable-definition)
