@@ -178,5 +178,8 @@ node --expose-gc --inspect main.js
 
 
 ### Sources:
-#### Basic data structures:
+#### Javascript Wikipedia page:
 https://en.wikipedia.org/wiki/JavaScript
+
+#### Memory Management:
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management
