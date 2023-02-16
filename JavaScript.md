@@ -6,7 +6,6 @@ This journal page details various concepts (and relative syntax) I have learned 
 * [Sources](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#sources)
 
 ### Variable definition
-[Source used](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#variable-definition-1)
 
 Like Python, javascript variables are dynamically typed. This meaning, initial definition of a variable does not define its type. Instead its type is defined when the variable points to data. The type of data determines the variable's type. 
 
@@ -41,7 +40,6 @@ console.log(typeof bar); //this will return "string"
 ```
 
 ### Classes
-[Source used](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/JavaScript#classes-1)
 
 A Class serves as a definition for a custom object
 
@@ -161,3 +159,7 @@ This section will cover details about how javascript is functioning in the backg
 
 ### Interpretation
 Javascript is a programming language primarily used by web browsers. Much of its functionality is built under the pretense that it will be interpreted by a browser. Javascript's role in a browser, as opposed to HTML, is to provide a more interactive and dynamic experience to the user. One that HTML simply can not due to lack of features.
+
+### Sources:
+#### Basic data structures:
+https://en.wikipedia.org/wiki/JavaScript
