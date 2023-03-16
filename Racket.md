@@ -2,8 +2,9 @@
 # Syntax & Semantics
 Racket is a functional language, meaning it relies very heavily on performing functions rather than creating and manipulating objects in a more
 object oriented language such as Python or Javascript.
-\
-Also, absolutely everything needs to be in brackets `()` from defining functions, calling functions, printing to stdout, if statements, variable definiton, etc...
+
+
+Absolutely everything needs to be in brackets `()` from defining functions, calling functions, printing to stdout, if statements, variable definiton, etc...
 \
 Most files end up with large trails of brackets `))))))`, so be careful and considerate with formatting if you plan to edit files at a later date.
 ## Contents
