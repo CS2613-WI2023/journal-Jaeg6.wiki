@@ -14,6 +14,7 @@ _______
 ### Variable definition
 
 Variables, like Python and Javascript, seem to be dynamically typed. That is, their data type is determined only when data is given to the variable
+
 I have learned to define variables in racket in two ways:
 
 The simpler method is as follows:
