@@ -37,7 +37,7 @@ Variables can be set to any new value and will assume the data type of the new v
 _______
 ### Functions
 
-The meat of Racket programming will be taking place within functions. Unlike with Python or Javascript, There are no classes. 
+The meat of Racket programming will be taking place within functions.
 
 Function definition is as follows:
 ```rkt
@@ -113,5 +113,9 @@ The return value is a new list:
 ```
 `(4 1 2 3)
 ```
+
+______
+### Source
+https://beautifulracket.com/explainer/data-structures.html
 
 # Supported Paradigms
