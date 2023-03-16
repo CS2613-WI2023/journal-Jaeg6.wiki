@@ -10,6 +10,7 @@ Most files end up with large trails of brackets `))))))`, so be careful and cons
 * [Variable Definition](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/Racket#variable-definition)
 * [Functions](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/Racket#functions)
 * [Math](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/Racket#math)
+* [Sources](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/Racket#sources)
 _______
 ### Variable definition
 
@@ -74,6 +75,10 @@ Other examples:
 (* 5 8) ;5 * 8
 (/ 5 8) ;5 / 8
 ```
+_____
+### Sources
+https://docs.racket-lang.org/reference/define.html
+https://docs.racket-lang.org/reference/let.html
 
 # Data Structures and Libraries
 
