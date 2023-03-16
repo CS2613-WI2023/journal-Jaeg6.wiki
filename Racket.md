@@ -81,6 +81,8 @@ https://docs.racket-lang.org/reference/define.html
 
 https://docs.racket-lang.org/reference/let.html
 
+https://docs.racket-lang.org/heresy/math.html
+
 # Data Structures and Libraries
 
 In Racket, there are a few data structures to be aware of:
