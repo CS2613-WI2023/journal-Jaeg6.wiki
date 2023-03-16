@@ -8,8 +8,8 @@ Also, absolutely everything needs to be in brackets `()` from defining functions
 Most files end up with large trails of brackets `))))))`, so be careful and considerate with formatting if you plan to edit files at a later date.
 ## Contents
 * [Variable Definition](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/Racket#variable-definition)
-* [Functions](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/Racket#classes)
-* [Sources](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/Racket#sources)
+* [Functions](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/Racket#functions)
+* [Math](https://github.com/CS2613-WI2023/journal-Jaeg6/wiki/Racket#math)
 _______
 ### Variable definition
 
@@ -49,17 +49,69 @@ where `func-name` represents the function's name when you wish to call it. `para
 
 Example function creation and call:
 ```rkt
-(define (add-values x y)
+(define (add-values x y) ;function creation
   (+ x y) ;x + y
 )
 
-(add-values 1 2)
+(add-values 1 2) ;function call
 ```
 Output:
 ```
 3
 ```
+______
+
+### Math
+Performing arithmetic in Racket is a little more convoluted than Python or JS. The syntax is slightly different:
+```rkt
+(+ 5 8) ;This performs the operation: 5 + 8
+```
+The operator comes first, then the first value, followed by the second value.
+Other examples:
+```rkt
+(- 5 8) ;5 - 8
+(* 5 8) ;5 * 8
+(/ 5 8) ;5 / 8
+```
 
 # Data Structures and Libraries
+
+In Racket, there are a few data structures to be aware of:
+
+- pair
+- list
+- hash table
+- association list
+- vector
+- structure type
+
+I explored two of these types being: `pair` and `list`
+
+### Pair
+A `pair` is a structure that holds only two values (hence the name pair). Pairs are often created using the `cons` keyword, which combines two values into a `pair` together:
+```rkt
+(cons x y) ;creates a pair: (x, y)
+```
+This returns a new pair:
+```
+'(4 . 5)
+```
+______
+### List
+A `list` is a data structure, similar to pair, that holds (potentially) an infinite amount of data. Lists can be initialized as a value for a varialbe:
+```rkt
+(define lst '(1 2 3))
+```
+Note the `'` character before the brackets. This tells Racket that these brackets enclose a `list` of values.
+
+Lists can function as `pairs` as well, and can therefore be a parameter for the `cons` function:
+```rkt
+(define lst '(1 2 3))
+(cons 4 lst)
+```
+The return value is a new list:
+```
+`(4 1 2 3)
+```
 
 # Supported Paradigms
