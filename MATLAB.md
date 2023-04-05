@@ -4,12 +4,6 @@ This journal page details various concepts (and relative syntax) I have learned 
 
 MATLAB, compared to racket, is much closer in syntax/structure to more well known languages such as Python and JavaScript.
 MATLAB provides many applications for both procedural and object-oriented programming. 
-
-## Contents
-* [Variable Definition]()
-* [Functions]()
-* [Math]()
-* [Sources]()
 _______
 ### Variable definition
 Variables in MATLAB are dynamically typed. 
@@ -98,6 +92,7 @@ output:
 ```
 _____
 ### Sources
+- Various places in the official [documentation](https://www.mathworks.com/help/matlab/)
 
 # Data Structures and Libraries
 Interestingly, all data types in MATLAB seem to point back to an array. 
