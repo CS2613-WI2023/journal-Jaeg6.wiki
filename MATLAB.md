@@ -134,3 +134,13 @@ MATLAB is multi-paradigm like the rest we've covered. It features four paradigms
 
 ### Source
 - https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html
+
+# Under the Hood
+MATLAB is a scripting based language that is interpreted and compiled within Mathwork's MATLAB software.
+
+MATLAB provides two-way integration with a large list of programming languages. Some of which include:
+- C++
+- Java
+- Python
+
+A proper list and specific integration steps can be found [here](https://www.mathworks.com/help/matlab/external-language-interfaces.html)
